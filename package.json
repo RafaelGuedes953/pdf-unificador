@@ -28,7 +28,7 @@
     "@types/node": "^26.6.12",
     "pdfjs-dist": "^6.5.438",
     "sortablejs": "^1.15.7",
-    "tsx": "^4.23.15",
+    "tsx": "^4.23.16",
     "typescript": "^7.0.2"
   }
 }
